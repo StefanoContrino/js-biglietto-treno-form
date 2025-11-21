@@ -1,3 +1,8 @@
+/* Here the computer will analyze the data inserted by the user and
+calulate the right amout of money they need to travel, based on how
+many kilometers they need to travel and their age.
+Then everything will show up in the second card */
+
 document.getElementById("send-data").addEventListener("click", () => {
     let nameEl = document.getElementById("name-surname").value.trim();
     document.getElementById("passenger-name").innerText = nameEl;
@@ -22,6 +27,8 @@ document.getElementById("send-data").addEventListener("click", () => {
     document.getElementById("carriage-number").innerText = Math.floor(Math.random() * 10) + 1;
     
 })
+
+/* Here the computer will simply eliminate the data if the user chooses to */
 
 document.getElementById("delete-data").addEventListener("click", () => {
     document.getElementById("name-surname").value = "";

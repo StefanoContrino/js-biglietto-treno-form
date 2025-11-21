@@ -12,9 +12,9 @@
 
 <div class="container-fluid">
 
-    <div class="row mb-5">
-        <h1 class="white-text text-center">Calcola il prezzo del tuo biglietto</h1>
-    </div>
+        <h1 class="white-text text-center mb-5">Calcola il prezzo del tuo biglietto</h1>
+
+<!-- First card, where the user can write his/hers data -->
 
         <div class="row m-2 white-back border-el p-2">
             <div class="col-4">
@@ -25,7 +25,7 @@
             </div>
             <div class="col-4">
                 <p class="red-text text-center">Km da percorrere</p>
-                <div class="input-group mb-3">
+                <div class="input-group">
                     <input type="text" id="km-togo" class="form-control" placeholder="Km da percorrere">
                 </div>
             </div>
@@ -38,6 +38,8 @@
 
             <div class="row mb-2">
 
+<!-- The two button to send or delete the data -->
+
                 <div class="col-6 d-flex justify-content-end">
                     <button type="button" id="send-data" class="btn btn-primary btn-sm">Genera</button>
                 </div>
@@ -46,11 +48,14 @@
                 </div>
 
             </div>
+
         </div>
     
         <h1 class="white-text red-back text-center mb-5">Il tuo biglietto</h1>
 
-    <div class="row d-flex pb-5 p-1 border-el white-back m-2">
+<!-- The secondo card, where the data inserted by the user will show up -->
+
+    <div class="row pb-5 p-1 border-el white-back m-2">
         <div class="col-4">
             
             <h3>Nome passeggero/a</h3>
@@ -86,11 +91,6 @@
         </div>
     
 </div>
-
-        
-
-
-
 
     <script src="./main.js"></script>
     
