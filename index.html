@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biglietto Treno Form</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container-fluid">
+
+    <div class="row mb-5">
+        <h1 class="white-text text-center">Calcola il prezzo del tuo biglietto</h1>
+    </div>
+
+        <div class="row m-2 white-back border-el p-2">
+            <div class="col-4">
+                <p class="red-text text-center">Nome e cognome</p>
+                <div class="input-group mb-3">
+                    <input type="text" id="name-surname" class="form-control" placeholder="Nome e cognome">
+                </div>
+            </div>
+            <div class="col-4">
+                <p class="red-text text-center">Km da percorrere</p>
+                <div class="input-group mb-3">
+                    <input type="text" id="km-togo" class="form-control" placeholder="Km da percorrere">
+                </div>
+            </div>
+            <div class="col-4">
+                <p class="red-text text-center">Fascia d'età</p>
+                <div class="input-group mb-3">
+                    <input type="text" id="age-range" class="form-control" placeholder="Età">
+                </div>
+            </div>
+
+            <div class="row mb-2">
+
+                <div class="col-6 d-flex justify-content-end">
+                    <button type="button" id="send-data" class="btn btn-primary btn-sm">Genera</button>
+                </div>
+                <div class="col-6 d-flex justify-content-start">
+                    <button type="button" id="delete-data" class="btn btn-primary btn-sm">Annulla</button>
+                </div>
+
+            </div>
+        </div>
+    
+        <h1 class="white-text red-back text-center mb-5">Il tuo biglietto</h1>
+
+    <div class="row d-flex pb-5 p-1 border-el white-back m-2">
+        <div class="col-4">
+            
+            <h3>Nome passeggero/a</h3>
+            <h4 id="passenger-name"></h4>
+
+        </div>
+
+        <div class="col-2">
+
+            <h4>Offerta</h4>
+            <p id="offer"></p>
+
+        </div>
+
+        <div class="col-2">
+
+            <h4>Carrozza</h4>
+            <p id="carriage-number"></p>
+        </div>
+
+        <div class="col-2">
+        
+            <h4>Codice CP</h4>
+            <p>92911</p>
+
+        </div>
+
+        <div class="col-2">
+
+            <h4>Costo biglietto</h4>
+            <p id="ticket-price"></p>
+
+        </div>
+    
+</div>
+
+        
+
+
+
+
+    <script src="./main.js"></script>
+    
+</body>
+</html>
